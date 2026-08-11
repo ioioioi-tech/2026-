@@ -1,0 +1,42 @@
+# Python environments and caches
+**/.venv/
+**/venv/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Generated application bundles
+**/dist/
+**/build/
+
+# Embedded toolchain build outputs
+**/Debug/
+**/Objects/
+**/Listings/
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.map
+*.lnp
+*.lst
+*.dep
+
+# IDE/user-local files
+**/.git.backup/
+**/.claude/
+**/.vscode/
+**/.idea/
+**/.theia/
+*.uvguix.*
+*.uvoptx
+
+# Logs and operating-system metadata
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db

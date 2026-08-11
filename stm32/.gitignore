@@ -1,0 +1,28 @@
+# Keil/ARM build outputs
+MDK-ARM/gm6020_1/
+MDK-ARM/Objects/
+MDK-ARM/Listings/
+MDK-ARM/*.log
+MDK-ARM/*.bak
+MDK-ARM/*.dep
+MDK-ARM/*.crf
+MDK-ARM/*.d
+MDK-ARM/*.o
+MDK-ARM/*.axf
+MDK-ARM/*.hex
+MDK-ARM/*.htm
+MDK-ARM/*.lnp
+MDK-ARM/*.map
+MDK-ARM/*.sct
+MDK-ARM/*.lst
+MDK-ARM/*.csv
+MDK-ARM/*_console.txt
+MDK-ARM/*.uvguix.*
+MDK-ARM/*.uvoptx
+MDK-ARM/.claude/
+
+# Editor and OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

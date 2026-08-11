@@ -1,0 +1,6 @@
+Debug/
+*.o
+*.d
+*.out
+*.hex
+*.map
